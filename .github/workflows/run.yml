@@ -1,8 +1,6 @@
 name: VGNewsFa
 
 on:
-  schedule:
-    - cron: "12,42 * * * *"   # UTC, twice an hour
   workflow_dispatch:
 
 permissions:
