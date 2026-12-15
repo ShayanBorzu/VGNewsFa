@@ -16,9 +16,9 @@ public sealed class GeminiTranslator
         "Reply with a JSON object with exactly three fields: " +
         "\"title\": the Persian translation of the headline. " +
         "\"summary\": a very short Persian news blurb of at most two short sentences (about 200 characters), based only on the given summary; an empty string if the input summary is empty. " +
-        "\"hashtags\": an array of 2 or 3 short hashtags about the main game, company or platform, without the # sign and without spaces (use underscores). " +
+        "\"hashtags\": an array of 1 to 3 short hashtags about the main game, company or platform, without the # sign and without spaces (use underscores) both in english and persian. " +
         "Keep game titles, studio names, platform names and product names in English (Latin script) inside the Persian text. " +
-        "Keep numbers, dates and prices accurate. Use Persian quotation marks « » instead of straight quotes. Use a neutral news tone. Do not add facts, opinions or commentary.";
+        "Keep numbers, dates ( change the dates to Jalali) and prices accurate. Use Persian quotation marks « » instead of straight quotes. Use a neutral news tone. Do not add facts, opinions or commentary.";
 
     readonly HttpClient _http;
     readonly string[] _keys;
